@@ -7,4 +7,4 @@ weekly_cost = jobs_lost * average_job_cost
 yearly_cost = weekly_cost * 52
 print('You lose about ' + str(round(jobs_lost, 2)) + " jobs a week")
 print('You lose about $' + str(round(weekly_cost, 2)) + " a week")
-print('You lose about $' + str(round(yearly_cost,2)) + " a year")
+print('You lose about $' + str(round(yearly_cost, 2)) + " a year")
